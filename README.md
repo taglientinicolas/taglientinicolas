@@ -19,4 +19,4 @@ PHP • Laravel • MySQL • Redis • Docker • REST APIs
 
 ## 📫 Connect with me
 
-LinkedIn: [https://linkedin.com/in/tuusuario](https://www.linkedin.com/in/nicolastaglienti/)
+LinkedIn: [https://linkedin.com/in/nicolastaglienti](https://www.linkedin.com/in/nicolastaglienti/)
